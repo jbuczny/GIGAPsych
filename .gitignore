@@ -1,0 +1,12 @@
+# Source material that must never be published with the website
+*.docx
+*.doc
+*.pdf
+~$*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
