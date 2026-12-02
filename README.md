@@ -3,7 +3,7 @@
 The public website for **GIGAPsych** — an open science platform for secure raw data sharing,
 merging, harmonizing, evaluation and synthesis.
 
-Live site: <https://jbuczny.github.io/gigapsych/>
+Live site: <https://jbuczny.github.io/GIGAPsych/>
 Platform prototype: <https://demo.gigapsych.eu/>
 
 ---
