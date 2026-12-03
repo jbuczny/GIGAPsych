@@ -19,7 +19,7 @@ platform.html     What the platform does with donated data, plus the architectur
 roadmap.html      The two development tracks and the longer-term direction
 team.html         The people, with links to their profiles
 contact.html      Contacts, how to donate data, how to request data, about the project
-404.html          Not-found page (uses absolute /gigapsych/… paths — see note below)
+404.html          Not-found page (uses absolute /GIGAPsych/… paths — see note below)
 assets/css/       One stylesheet
 assets/js/        One script: theme toggle, mobile menu, reveal-on-scroll
 assets/img/       Logo / favicon
@@ -67,7 +67,7 @@ publishes; there is no build and no workflow to wait for.
 
 **If the repository is ever renamed or moved to a custom domain**, update:
 
-1. the absolute paths in `404.html` (`/gigapsych/…`);
+1. the absolute paths in `404.html` (`/GIGAPsych/…`);
 2. the `<link rel="canonical">` and `og:url` tags at the top of each page.
 
 Everything else uses relative paths and will follow automatically.
